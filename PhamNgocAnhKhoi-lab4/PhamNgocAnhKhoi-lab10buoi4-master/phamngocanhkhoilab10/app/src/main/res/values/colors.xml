@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#0C8A7C</color>
+    <color name="primaryDark">#0A5D58</color>
+    <color name="secondary">#FFB347</color>
+    <color name="backgroundTop">#F0FBFF</color>
+    <color name="backgroundBottom">#D8F1FF</color>
+    <color name="surfaceMain">#FFFFFF</color>
+    <color name="surfaceMuted">#E9F7F5</color>
+    <color name="textPrimary">#0F2D3A</color>
+    <color name="textSecondary">#4A6171</color>
+    <color name="cardStroke">#D5E6EF</color>
+    <color name="teal_action">#11A49A</color>
+</resources>

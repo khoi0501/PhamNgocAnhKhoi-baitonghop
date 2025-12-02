@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">12 Cung Hoàng Đạo</string>
+    <string name="title_zodiac">APP 12 CUNG HOÀNG ĐẠO</string>
+    <string name="subtitle_zodiac">Chạm vào một cung để xem nhanh thông tin</string>
+    <string name="action_see_more">XEM THÊM</string>
+    <string name="action_back">QUAY LẠI</string>
+    <string name="cd_zodiac_aries">Bạch Dương</string>
+    <string name="cd_zodiac_taurus">Kim Ngưu</string>
+    <string name="cd_zodiac_gemini">Song Tử</string>
+    <string name="cd_zodiac_cancer">Cự Giải</string>
+    <string name="cd_zodiac_leo">Sư Tử</string>
+    <string name="cd_zodiac_virgo">Xử Nữ</string>
+    <string name="cd_zodiac_libra">Thiên Bình</string>
+    <string name="cd_zodiac_scorpio">Bọ Cạp</string>
+    <string name="cd_zodiac_sagittarius">Nhân Mã</string>
+    <string name="cd_zodiac_capricorn">Ma Kết</string>
+    <string name="cd_zodiac_aquarius">Bảo Bình</string>
+    <string name="cd_zodiac_pisces">Song Ngư</string>
+
+    <string name="zodiac_name_aries">Bạch Dương - Aries</string>
+    <string name="zodiac_range_aries">(21/3 - 19/4)</string>
+    <string name="zodiac_desc_aries">Tinh thần tiên phong giúp Bạch Dương luôn chủ động trước mọi thay đổi. Bạn đầy năng lượng, sẵn sàng bắt tay vào các kế hoạch mới và truyền cảm hứng cho tập thể.</string>
+
+    <string name="zodiac_name_taurus">Kim Ngưu - Taurus</string>
+    <string name="zodiac_range_taurus">(20/4 - 20/5)</string>
+    <string name="zodiac_desc_taurus">Sự kiên định và thực tế giúp Kim Ngưu xử lý tốt các vấn đề tài chính. Bạn có xu hướng tìm kiếm sự ổn định và luôn chăm chút cho chất lượng cuộc sống.</string>
+
+    <string name="zodiac_name_gemini">Song Tử - Gemini</string>
+    <string name="zodiac_range_gemini">(21/5 - 20/6)</string>
+    <string name="zodiac_desc_gemini">Khả năng giao tiếp linh hoạt cho phép Song Tử kết nối với mọi người rất nhanh. Đây là thời điểm phù hợp để bạn học thêm kỹ năng mới hoặc lên kế hoạch cho các chuyến đi.</string>
+
+    <string name="zodiac_name_cancer">Cự Giải - Cancer</string>
+    <string name="zodiac_range_cancer">(21/6 - 22/7)</string>
+    <string name="zodiac_desc_cancer">Cự Giải dành nhiều thời gian cho gia đình và những người thân thiết. Sự nhạy cảm giúp bạn nắm bắt nhu cầu của người khác, từ đó mang đến cảm giác an toàn cho tập thể.</string>
+
+    <string name="zodiac_name_leo">Sư Tử - Leo</string>
+    <string name="zodiac_range_leo">(23/7 - 22/8)</string>
+    <string name="zodiac_desc_leo">Sư Tử toả sáng khi được đứng ở vị trí lãnh đạo. Bạn có khả năng lan tỏa sự tự tin, đồng thời biết cách động viên mọi người cố gắng hết mình để đạt mục tiêu chung.</string>
+
+    <string name="zodiac_name_virgo">Xử Nữ - Virgo</string>
+    <string name="zodiac_range_virgo">(23/8 - 22/9)</string>
+    <string name="zodiac_desc_virgo">Sự tỉ mỉ giúp Xử Nữ luôn kiểm soát tốt chất lượng công việc. Hãy tận dụng khoảng thời gian này để sắp xếp lại kế hoạch cá nhân và cải thiện sức khỏe.</string>
+
+    <string name="zodiac_name_libra">Thiên Bình - Libra</string>
+    <string name="zodiac_range_libra">(23/9 - 22/10)</string>
+    <string name="zodiac_desc_libra">Thiên Bình quan tâm đến sự cân bằng trong mọi mối quan hệ. Bạn khéo léo dung hòa khác biệt và luôn tìm kiếm giải pháp hợp tác đôi bên cùng có lợi.</string>
+
+    <string name="zodiac_name_scorpio">Bọ Cạp - Scorpio</string>
+    <string name="zodiac_range_scorpio">(23/10 - 21/11)</string>
+    <string name="zodiac_desc_scorpio">Bọ Cạp có trực giác mạnh mẽ và quyết tâm cao. Khi bạn tin vào điều gì đó, bạn theo đuổi đến cùng và sẵn sàng thay đổi để đạt được kết quả tốt nhất.</string>
+
+    <string name="zodiac_name_sagittarius">Nhân Mã - Sagittarius</string>
+    <string name="zodiac_range_sagittarius">(22/11 - 21/12)</string>
+    <string name="zodiac_desc_sagittarius">Niềm yêu thích tự do khiến Nhân Mã luôn khao khát trải nghiệm mới. Đây là thời điểm thích hợp để bạn mở rộng kiến thức và kết nối với những người bạn quốc tế.</string>
+
+    <string name="zodiac_name_capricorn">Ma Kết - Capricorn</string>
+    <string name="zodiac_range_capricorn">(22/12 - 19/1)</string>
+    <string name="zodiac_desc_capricorn">Ma Kết tập trung cao độ vào mục tiêu sự nghiệp. Với tính kỷ luật và chịu khó, bạn có thể hoàn thành các dự án dài hạn, đồng thời truyền cảm hứng cho người khác.</string>
+
+    <string name="zodiac_name_aquarius">Bảo Bình - Aquarius</string>
+    <string name="zodiac_range_aquarius">(20/1 - 18/2)</string>
+    <string name="zodiac_desc_aquarius">Sự sáng tạo độc đáo giúp Bảo Bình nhìn ra hướng giải quyết mới mẻ cho vấn đề cũ. Bạn thích hợp với những dự án cộng đồng và hoạt động chia sẻ tri thức.</string>
+
+    <string name="zodiac_name_pisces">Song Ngư - Pisces</string>
+    <string name="zodiac_range_pisces">(19/2 - 20/3)</string>
+    <string name="zodiac_desc_pisces">Song Ngư sống với cảm xúc phong phú và trực giác nhạy bén. Khi bạn cho phép bản thân nghỉ ngơi, nguồn cảm hứng nghệ thuật sẽ quay trở lại mạnh mẽ hơn.</string>
+</resources>

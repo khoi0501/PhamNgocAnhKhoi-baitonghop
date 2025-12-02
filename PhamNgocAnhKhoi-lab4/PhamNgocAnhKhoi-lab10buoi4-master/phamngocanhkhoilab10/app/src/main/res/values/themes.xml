@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Phamngocanhkhoilab10" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/teal_action</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/backgroundTop</item>
+        <item name="materialCardViewStyle">@style/Widget.App.Card</item>
+    </style>
+
+    <style name="Theme.Phamngocanhkhoilab10" parent="Base.Theme.Phamngocanhkhoilab10" />
+
+    <style name="Widget.App.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="android:clipToPadding">false</item>
+        <item name="cardBackgroundColor">@color/surfaceMain</item>
+        <item name="strokeColor">@color/cardStroke</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+</resources>

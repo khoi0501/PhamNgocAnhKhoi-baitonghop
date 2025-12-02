@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="deep_space">#0A1A3A</color>
+    <color name="soft_white">#F2F7FF</color>
+    <color name="soft_yellow">#FAD961</color>
+    <color name="cardNight">#1C2750</color>
+    <color name="zodiacAries">#FF6F61</color>
+    <color name="zodiacTaurus">#6CCB5F</color>
+    <color name="zodiacGemini">#FFB347</color>
+    <color name="zodiacCancer">#5AD0E3</color>
+    <color name="zodiacLeo">#FF8C42</color>
+    <color name="zodiacVirgo">#8BC34A</color>
+    <color name="zodiacLibra">#64B5F6</color>
+    <color name="zodiacScorpio">#BA68C8</color>
+    <color name="zodiacSagittarius">#F06292</color>
+    <color name="zodiacCapricorn">#795548</color>
+    <color name="zodiacAquarius">#26C6DA</color>
+    <color name="zodiacPisces">#4DD0E1</color>
+</resources>

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Truyện cười Y tế</string>
+    <string name="tagline">Cười tươi hơn, khỏe mạnh hơn mỗi ngày.</string>
+    <string name="featured_title">Truyện nổi bật</string>
+    <string name="featured_desc">Đọc ngay câu chuyện y tế hài hước được nhiều người yêu thích.</string>
+    <string name="featured_button">Đọc ngay</string>
+    <string name="back">Quay lại</string>
+    <string name="search">Tìm kiếm</string>
+    <string name="filter">Lọc</string>
+    <string name="show_in">Show In</string>
+    <string name="grid_view">Lưới</string>
+    <string name="list_view">Danh sách</string>
+    <string name="read">Đọc</string>
+    <string name="joke_icon">Icon truyện cười</string>
+</resources>

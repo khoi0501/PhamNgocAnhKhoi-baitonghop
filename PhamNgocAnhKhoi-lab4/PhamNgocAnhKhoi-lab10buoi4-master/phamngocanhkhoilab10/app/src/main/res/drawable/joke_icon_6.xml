@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp"
+    android:height="60dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Placeholder for "Thuốc bổ xíu nữa" - Pill icon -->
+    <path
+        android:fillColor="#14B8A6"
+        android:pathData="M9.5,3A5.5,5.5 0,0 1,15 8.5c0,1.61 -0.59,3.09 -1.56,4.23l-1.87,1.87c-0.39,0.39 -1.02,0.39 -1.41,0l-2.83,-2.83c-0.39,-0.39 -0.39,-1.02 0,-1.41L8.27,9.56C7.29,8.59 6.5,7.11 6.5,5.5C6.5,4.03 7.03,2.68 7.93,1.59L9.5,3zM5.5,5.5c0,1.38 0.56,2.63 1.46,3.54L5.5,10.5L5.5,5.5zM18.5,18.5c-1.38,0 -2.63,-0.56 -3.54,-1.46L18.5,13.5v5H18.5z"/>
+</vector>
